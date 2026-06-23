@@ -1,0 +1,72 @@
+.encap-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1rem;
+  min-height: 220px;
+}
+
+.encap-direction {
+  font-size: 0.8rem;
+  color: #999;
+  letter-spacing: 0.02em;
+}
+
+.encap-stack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.encap-empty {
+  color: #666;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.encap-layer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  padding: 1rem;
+  border: 2px solid;
+}
+
+.encap-layer-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.encap-payload {
+  font-size: 0.75rem;
+  color: #ccc;
+  padding: 0.5rem 1rem;
+  background: #111;
+  border-radius: 4px;
+}
+
+.encap-layer--ethernet {
+  border-color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.08);
+}
+.encap-layer--ip {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.08);
+}
+.encap-layer--tcp {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.08);
+}
+.encap-layer--tls {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+}
+.encap-layer--http {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.08);
+}

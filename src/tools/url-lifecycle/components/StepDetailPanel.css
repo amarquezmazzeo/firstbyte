@@ -1,0 +1,39 @@
+.detail-panel {
+  background: #161616;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.detail-panel-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+
+.detail-panel-label {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.detail-panel-text {
+  margin: 0 0 0.75rem;
+  color: #ccc;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.detail-panel-rtt {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.detail-panel-illustrative {
+  color: #6b7280;
+  font-style: italic;
+}
