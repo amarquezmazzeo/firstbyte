@@ -1,0 +1,9 @@
+.graph-view {
+  display: block;
+  overflow: visible;
+}
+
+.graph-view-edge {
+  stroke: #555;
+  stroke-width: 1.5;
+}

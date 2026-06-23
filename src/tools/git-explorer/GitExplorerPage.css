@@ -1,0 +1,56 @@
+.git-explorer-page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.git-explorer-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.git-explorer-header p {
+  margin: 0;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.repo-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.repo-form input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #161616;
+  color: #eee;
+  font-size: 0.95rem;
+  font-family: monospace;
+}
+
+.repo-form button {
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  border: 1px solid #2d5e8c;
+  background: #2d5e8c;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.repo-form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.repo-source-note {
+  margin: -0.5rem 0 0;
+  font-size: 0.8rem;
+  color: #6b9b6b;
+}

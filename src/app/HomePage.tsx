@@ -7,6 +7,11 @@ const TOOLS = [
     name: "Type a URL, hit enter",
     description: "DNS → TCP → TLS → HTTP, step by step, with a real DNS lookup.",
   },
+  {
+    path: "/tools/git-explorer",
+    name: "Git Explorer",
+    description: "Watch a real repository's commit graph build up, one commit at a time.",
+  },
 ];
 
 export function HomePage() {
